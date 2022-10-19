@@ -1,7 +1,7 @@
-[ ] Storage server deployment.
-[ ] Compute node deployment.
-[ ] New VMWare server. Replaces current servers (too old to be updated). Could be faster CPUs, more RAM, and get hulao redundancy.
-[ ] Requires new network switches to get Swarm private network.
+- [ ] Storage server deployment.
+- [ ] Compute node deployment.
+- [ ] New VMWare server. Replaces current servers (too old to be updated). Could be faster CPUs, more RAM, and get hulao redundancy.
+- [ ] Requires new network switches to get Swarm private network.
 
 
 Things for us to know:

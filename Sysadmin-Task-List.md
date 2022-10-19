@@ -12,6 +12,7 @@
   - [ ] Decommission `n20` -- do we want to do something with it?
 - [ ] New VMWare server. Replaces current servers (too old to be updated). Could be faster CPUs, more RAM, and get hulao redundancy.
   - [ ] Requires new network switches to get Swarm private network. Waiting on Super Micro.
+- [ ] Add gnomon.ucsf.edu to our SSL cert
 
 
 Things for us to know:

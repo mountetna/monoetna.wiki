@@ -1,4 +1,7 @@
-- [ ] Storage server deployment. Requires Saurabh to finish cleaning up /data3
+- [ ] Storage server deployment. 
+  - [ ] Saurabh to finish cleaning up /data3.
+  - [ ] Downtime -- storage servers swapped.
+  - [ ] Wipe old BeeGFS server.
   - [ ] Set up rsync server.
   - [ ] Set up new tape backup.
   - [ ] Set up new cloud backup.

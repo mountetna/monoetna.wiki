@@ -3,6 +3,7 @@
   - [ ] Downtime -- storage servers swapped.
   - [ ] Wipe old BeeGFS server.
   - [ ] Set up rsync server.
+    - [ ] Make sure /cache is also backed up via rsync
   - [ ] Set up new tape backup.
   - [ ] Set up new cloud backup (Azure via IT).
   - [ ] Erase old cloud backup.

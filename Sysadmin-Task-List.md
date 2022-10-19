@@ -3,11 +3,13 @@
   - [ ] Downtime -- storage servers swapped.
   - [ ] Wipe old BeeGFS server.
   - [ ] Set up `rsync` server.
-    - [ ] Make sure `/cache` is also backed up via rsync
+    - [ ] Make sure `/cache` is also backed up via `rsync`
   - [ ] Set up new tape backup.
   - [ ] Set up new cloud backup (Azure via IT).
   - [ ] Erase old cloud backup.
 - [ ] Compute node deployment to C4. Depends on supply chain / buyer.
+  - [ ] Update ship-to address when PO gets executed.
+  - [ ] Decommission `n20` -- do we want to do something with it?
 - [ ] New VMWare server. Replaces current servers (too old to be updated). Could be faster CPUs, more RAM, and get hulao redundancy.
 - [ ] Requires new network switches to get Swarm private network.
 

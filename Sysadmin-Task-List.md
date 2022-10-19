@@ -11,7 +11,7 @@
   - [ ] Update ship-to address when PO gets executed.
   - [ ] Decommission `n20` -- do we want to do something with it?
 - [ ] New VMWare server. Replaces current servers (too old to be updated). Could be faster CPUs, more RAM, and get hulao redundancy.
-- [ ] Requires new network switches to get Swarm private network.
+  - [ ] Requires new network switches to get Swarm private network. Waiting on Super Micro.
 
 
 Things for us to know:

@@ -4,7 +4,8 @@
   - [ ] Wipe old BeeGFS server.
   - [ ] Set up rsync server.
   - [ ] Set up new tape backup.
-  - [ ] Set up new cloud backup.
+  - [ ] Set up new cloud backup (Azure via IT).
+  - [ ] Erase old cloud backup.
 - [ ] Compute node deployment to C4. Depends on supply chain / buyer.
 - [ ] New VMWare server. Replaces current servers (too old to be updated). Could be faster CPUs, more RAM, and get hulao redundancy.
 - [ ] Requires new network switches to get Swarm private network.

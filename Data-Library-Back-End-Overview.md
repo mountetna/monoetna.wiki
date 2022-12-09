@@ -14,3 +14,7 @@ The Data Library is a set of Docker containers running on a set of virtual machi
 | mte-nfs1 | Physical  | Storage | Centos 7 | 10.10.10.183 | mte-nfs1.ucsf.edu |
 | mte-bss1 | Physical  | Storage | Centos 7 | 169.230.134.186 | mte-bss1.ucsf.edu |
 | prometheus | Virtual | Portainer Host | Ubuntu 18.04.6 LTS | prometheus.dsco.ucsf.edu (cname) |
+
+
+## Networking
+

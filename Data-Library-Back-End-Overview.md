@@ -13,7 +13,7 @@ The Data Library is a set of Docker containers running on a set of virtual machi
 | mtetna-nfs1 | Virtual | NFS Storage for Shared App Cache | Ubuntu 18.04.6 LTS | 169.220.134.231 | mtetna-nfs1.ucsf.edu |
 | mte-nfs1 | Physical  | Storage | Centos 7 | 10.10.10.183 | mte-nfs1.ucsf.edu |
 | mte-bss1 | Physical  | Storage | Centos 7 | 169.230.134.186 | mte-bss1.ucsf.edu |
-| prometheus | Virtual | Swarm Manager | Ubuntu 18.04.6 LTS | prometheus.dsco.ucsf.edu (cname) |
+| prometheus | Virtual | Swarm Manager | Ubuntu 18.04.6 LTS | 169.230.134.198 | prometheus.dsco.ucsf.edu (cname) |
 
 
 ## Networking

@@ -93,4 +93,4 @@ Under the `edge` stack, you can manually force an update to the `edge_edge-apach
 
 #### Using Docker CLI
 
-Logging into one of the manager nodes as a sudo user (medusa, monitor, prometheus, dsco1), you can run a command like `docker service update -f edge_edge-apache` to restart the Apache container.
+Logging into one of the manager nodes as a sudo user (medusa, monitor, dsco-mgr1, dsco1), you can run a command like `docker service update -f edge_edge-apache` to restart the Apache container.

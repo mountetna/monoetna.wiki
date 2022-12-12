@@ -84,3 +84,13 @@ DNS.18 = gnomon.ucsf.edu
 Since we used the hostkey from /etc/ssl, we can just copy the new certificate to `/etc/ssl/hulao` and restart the edge-apache container.
 
 ### Restart the edge-apache container
+
+Note that restarting this container will cause a very brief service interruption. When possible, we prefer to warn our users that this will happen or schedule the restart when engineers are available to respond to any unexpected side effects.
+
+#### Using Portainer
+
+Under the `edge` stack, you can manually force an update to the `edge_edge-apache` service, or just update the entire stack. This should restart Apache and pick up the new certs, as long as they are named exactly the same as the previous certs.
+
+#### Using Docker CLI
+
+Logging into one of the manager nodes as a sudo user (medusa, monitor, prometheus, dsco1), you can run a command like `docker service update -f edge_edge-apache` to restart the Apache container.

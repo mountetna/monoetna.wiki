@@ -1,5 +1,5 @@
 - [ ] Storage server deployment. 
-  - [ ] Wipe old BeeGFS server.
+  - [x] Wipe old BeeGFS server.
   - [ ] Set up `rsync` server.
     - [ ] Make sure `/cache` is also backed up via `rsync`
   - [x] Set up new tape backup.

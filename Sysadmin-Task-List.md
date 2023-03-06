@@ -18,6 +18,7 @@
 
 Things for us to know:
 * Have to renew VMWare licenses every year -- like $200, but hard to tie to a PO. Used CC and got reimbursed.
+* We need to upgrade CentOS systems to, probably, RockyLinux 8 (to stay in lock-step with Wynton)
 * Could submit Slurm jobs from worker nodes (would need configuration)
 
 Obscure questions:

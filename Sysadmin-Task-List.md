@@ -1,3 +1,5 @@
+- [ ] I did it!
+
 - [ ] Storage server deployment. 
   - [x] Wipe old BeeGFS server.
   - [ ] Set up `rsync` server.

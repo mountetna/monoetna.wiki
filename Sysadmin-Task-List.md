@@ -1,15 +1,13 @@
-- [ ] I did it!
-
 - [ ] Storage server deployment. 
   - [x] Wipe old BeeGFS server.
-  - [ ] Set up `rsync` server.
+  - [x] Set up `rsync` server.
     - [ ] Make sure `/cache` is also backed up via `rsync`
   - [x] Set up new tape backup.
   - [ ] Set up new cloud backup (Azure via IT).
   - [ ] Erase old cloud backup.
 - [ ] Compute node deployment to C4. Depends on supply chain / buyer.
   - [x] Update ship-to address when PO gets executed.
-  - [ ] Secure delivery of node
+  - [x] Secure delivery of node
   - [ ] Decommission `n20` -- do we want to do something with it?
 - [x] New VMWare server. Replaces current servers (too old to be updated). Could be faster CPUs, more RAM, and get hulao redundancy.
   - [x] Requires new network switches to get Swarm private network. Waiting on Super Micro.

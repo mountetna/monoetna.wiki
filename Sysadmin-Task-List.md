@@ -12,7 +12,7 @@
 - [x] New VMWare server. Replaces current servers (too old to be updated). Could be faster CPUs, more RAM, and get hulao redundancy.
   - [x] Requires new network switches to get Swarm private network. Waiting on Super Micro.
 - [x] Add gnomon.ucsf.edu to our SSL cert
-
+- [ ] Enable scrontab or figure out where to schedule cron jobs on the cluster
 
 Things for us to know:
 * Have to renew VMWare licenses every year -- like $200, but hard to tie to a PO. Used CC and got reimbursed.
